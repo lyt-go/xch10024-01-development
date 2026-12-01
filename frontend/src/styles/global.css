@@ -253,3 +253,28 @@ h2 {
 }
 .status-legend { display: flex; flex-wrap: wrap; gap: 12px; margin: 0 0 10px; font-size: 12px; color: var(--muted); }
 .legend-item { background: #eef2f7; border-radius: 999px; padding: 2px 10px; }
+/* 班次交接 · 出发核查 */
+.shift-page .check-layout { display: grid; grid-template-columns: minmax(220px, 300px) minmax(0, 1fr); gap: 16px; margin-top: 14px; }
+.shift-list h3, .check-main h3, .sub h4 { margin: 0 0 10px; }
+.shift-card { display: block; width: 100%; text-align: left; background: #fff; border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; margin-bottom: 8px; cursor: pointer; font: inherit; color: inherit; }
+.shift-card strong { display: block; font-size: 14px; }
+.shift-card span { display: block; font-size: 12px; color: var(--muted); margin-top: 2px; }
+.shift-card.active { border-color: var(--brand); box-shadow: 0 0 0 2px rgb(23 88 73 / 18%); }
+.panel { background: #fff; border: 1px solid var(--border); border-radius: 12px; padding: clamp(14px, 2vw, 22px); }
+.sub { border-top: 1px solid var(--border); padding-top: 12px; margin-top: 12px; }
+.tag { display: inline-block; font-size: 12px; font-weight: 700; border-radius: 999px; padding: 1px 10px; margin-left: 6px; background: #eef2f7; color: #334155; }
+.tag.ok { background: #dcfce7; color: #166534; }
+.tag.bad { background: #fee2e2; color: #991b1b; }
+.route-row { display: block; margin: 6px 0; line-height: 1.7; }
+.muted { color: var(--muted); font-size: 13px; }
+.warn { background: #fff7ed; border-left: 4px solid #c2410c; border-radius: 6px; padding: 8px 12px; font-size: 13px; color: #7c2d12; }
+.notice { background: #ecfdf5; border-left: 4px solid #15803d; border-radius: 6px; padding: 8px 12px; font-size: 13px; color: #14532d; }
+.field { display: block; margin: 10px 0; }
+.field span { display: block; font-size: 12px; color: var(--muted); margin-bottom: 4px; }
+.field select, .field textarea, .field input { width: 100%; border: 1px solid #9eafa4; border-radius: 6px; padding: 8px; font: inherit; background: #fff; }
+.archive { display: grid; grid-template-columns: max-content 1fr; gap: 6px 14px; font-size: 13px; }
+.archive dt { color: var(--muted); }
+.archive dd { margin: 0; }
+@media (max-width: 900px) { .shift-page .check-layout { grid-template-columns: 1fr; } }
+.shift-card-wrap { position: relative; }
+.shift-card-actions { display: flex; justify-content: flex-end; gap: 12px; padding: 0 12px 8px; }

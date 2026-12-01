@@ -16,6 +16,7 @@ import * as review from './review'
 import * as bundle from './bundle'
 import * as exportlog from './exportlog'
 import * as shift from './shift'
+import * as credential from './credential'
 
 const DOMAINS = {
   site,
@@ -36,6 +37,7 @@ const DOMAINS = {
   bundle,
   exportlog,
   shift,
+  credential,
 }
 
 export function domainFor(key: string) {
